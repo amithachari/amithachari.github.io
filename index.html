@@ -28,7 +28,7 @@
 				<a href="#projects">Projects</a>
 				<a href="#skills">Skills</a>
 				<a href="#contact">Contact</a>
-				<a href="assets/Amith_Achari_Resume.pdf" class="btn btn--sm btn--outline" target="_blank" rel="noopener">Resume</a>
+				<a href="#contact" class="btn btn--sm btn--outline">Resume</a>
 			</nav>
 			<button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
 		</div>
@@ -47,7 +47,7 @@
 			</p>
 			<div class="hero__cta reveal">
 				<a href="#experience" class="btn btn--primary">Explore my work <i class="fas fa-arrow-right"></i></a>
-				<a href="assets/Amith_Achari_Resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener"><i class="fas fa-file-download"></i> Download resume</a>
+				<a href="#contact" class="btn btn--ghost"><i class="fas fa-file-alt"></i> Request resume</a>
 			</div>
 			<ul class="hero__social reveal">
 				<li><a href="https://www.linkedin.com/in/amithachari29/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
@@ -60,7 +60,7 @@
 	<!-- Impact numbers -->
 	<section class="impact" id="impact">
 		<div class="container impact__grid">
-			<div class="stat reveal"><span class="stat__num" data-count="2000">0</span><span class="stat__suffix"></span><p>machines simulated in parallel on GPU with NVIDIA Newton</p></div>
+			<div class="stat reveal"><span class="stat__num" data-count="500">0</span><span class="stat__suffix"></span><p>machines simulated in parallel on GPU with NVIDIA Newton</p></div>
 			<div class="stat reveal"><span class="stat__num" data-count="20">0</span><span class="stat__suffix">+</span><p>NPI programs delivered with real-time plant models</p></div>
 			<div class="stat reveal"><span class="stat__num" data-count="10">0</span><span class="stat__suffix">x</span><p>faster real-time models vs. high-fidelity baselines</p></div>
 			<div class="stat reveal"><span class="stat__num" data-count="400">0</span><span class="stat__suffix">+</span><p>Innovation Challenge entries, and my idea won</p></div>
@@ -82,7 +82,7 @@
 				<p>
 					Today I lead the development of <strong>GPU-accelerated Physical AI simulation</strong> on NVIDIA Newton and Isaac Sim, where hundreds of
 					haul trucks run in parallel to train and test autonomy, and I'm building <strong>agentic AI pipelines</strong> that turn engineering data into
-					sim-ready machine models in days instead of months.
+					sim-ready machine models in hours instead of weeks.
 				</p>
 				<p>
 					I hold a Master's in Mechanical Engineering (Robotics) from the <strong>University of Illinois Urbana-Champaign</strong>.
@@ -118,21 +118,22 @@
 			<div class="feature reveal">
 				<div class="feature__text">
 					<p class="section__kicker">Featured · 2026</p>
-					<h2>AT745 articulated truck in <span class="gradient-text">NVIDIA Newton</span></h2>
+					<h2>Caterpillar machines in <span class="gradient-text">NVIDIA Newton</span></h2>
 					<p>
-						I led a 4-engineer team, none of whom had used Newton before, to deliver the organization's first GPU-native Caterpillar machine model.
-						It has a kinematically linked, articulated multibody model, a real-time tire model and a custom L4 powertrain layer,
-						and it is integrated with deformable terrain, sensors and the autonomy stack for closed-loop simulation.
+						I led a 4-engineer team, none of whom had used Newton before, to deliver the organization's first GPU-native Caterpillar machine model:
+						an articulated haul truck with a multibody model, a real-time tire model and a custom GPU powertrain layer,
+						integrated with deformable terrain, sensors and the autonomy stack for closed-loop simulation.
+						I then architected an agentic AI pipeline that brings new machines into Newton in hours, not weeks.
 					</p>
 					<ul class="chips">
 						<li>NVIDIA Newton</li><li>Isaac Sim</li><li>Warp</li><li>MuJoCo</li><li>Python</li><li>Agentic AI</li>
 					</ul>
 				</div>
 				<div class="feature__metrics">
-					<div><span class="big">2000</span><p>trucks simulated concurrently</p></div>
+					<div><span class="big">500</span><p>trucks simulated concurrently</p></div>
 					<div><span class="big">2.03x</span><p>faster than real time at scale</p></div>
-					<div><span class="big">4</span><p>physics solvers benchmarked</p></div>
-					<div><span class="big">Months → Days</span><p>model build time with agentic pipeline</p></div>
+					<div><span class="big">1–4 hrs</span><p>to build a sim-ready machine, down from weeks</p></div>
+					<div><span class="big">100+</span><p>validated GPU components reused across machines</p></div>
 				</div>
 			</div>
 		</div>
@@ -166,13 +167,14 @@
 						<h3>Physical AI: GPU-Accelerated Machine Simulation</h3>
 						<p class="tl__lead">Bringing Caterpillar machines into NVIDIA Newton and Isaac Sim for massively parallel autonomy training and validation.</p>
 						<ul>
-							<li>Led a <strong>4-engineer team</strong> with no prior Newton experience to deliver the organization's <strong>first AT745 truck model</strong> in NVIDIA Newton</li>
-							<li>Built GPU-parallel engine, torque converter, transmission, steering, hoist and brake models in <strong>Python/Warp</strong>, validated against Dynasty</li>
-							<li>Scaled to <strong>2000 trucks simulated concurrently</strong> at 2.03x real time; benchmarked PhysX, MuJoCo, XPBD and Kamino solvers</li>
-							<li>Architected an <strong>agentic AI pipeline</strong> that generates validated sim-ready models from engineering data (Dynasty/CAD), cutting build time <strong>from months to days</strong></li>
-							<li>Ported Simulink controls to GPU through <strong>AI-assisted Simulink → C → Warp</strong> kernel conversion, avoiding manual rewrites</li>
+							<li>Led a <strong>4-engineer team</strong> with no prior Newton experience to deliver the organization's <strong>first GPU-native machine model</strong>, an articulated haul truck, in NVIDIA Newton</li>
+							<li>Architected and led an <strong>agentic AI pipeline</strong> in which specialist AI agents drive deterministic, unit-tested Python tools to turn CAD and engineering data into validated sim-ready models, cutting build time <strong>from weeks to 1–4 hours</strong> per machine</li>
+							<li>Built a shared library of <strong>100+ validated GPU components</strong> (powertrain, hydraulics, tires, brakes) in <strong>Python/Warp</strong>, so new machines are assembled from configuration with no new physics code</li>
+							<li>Scaled to <strong>500 trucks simulated concurrently</strong> at 2.03x real time; benchmarked PhysX, MuJoCo, XPBD and Kamino solvers</li>
+							<li>Ran real machine controllers in <strong>closed loop</strong> at their native 10 ms tick, and ported Simulink logic to GPU kernels through <strong>AI-assisted conversion</strong></li>
+							<li>Collaborated with <strong>NVIDIA</strong> to improve the pipeline, which now brings <strong>23 machines</strong> across trucks, loaders, compactors and excavators into simulation</li>
 							<li>Delivered a <strong>closed-loop autonomy demo</strong> integrating terrain, tire and sensor models with the autonomy stack across 4 teams</li>
-							<li>Automated Robotics dataset generation by replaying Dynasty results in Isaac Sim and exporting <strong>ROS bags</strong></li>
+							<li>Automated Robotics dataset generation by replaying high-fidelity simulation results in Isaac Sim and exporting <strong>ROS bags</strong></li>
 							<li>Proposed residual sim-to-sim calibration for learned fidelity correction, selected as a <strong>Spring 2026 Innovation Challenge finalist</strong></li>
 						</ul>
 						<ul class="chips chips--sm"><li>Newton</li><li>Isaac Sim</li><li>Warp</li><li>MuJoCo</li><li>Python</li><li>pytest</li><li>AI agents</li></ul>
@@ -289,6 +291,71 @@
 			</div>
 
 			<div class="projects">
+				<article class="project project--featured reveal" data-cat="ai">
+					<div class="pf__head">
+						<div>
+							<span class="project__date">Featured Project · 2026 · Caterpillar × NVIDIA Collaboration</span>
+							<h3>Agentic CAD-to-Simulation Pipeline <span class="gradient-text">(NVIDIA Newton / Isaac Sim)</span></h3>
+							<p class="pf__lead">
+								Traditional high-fidelity multibody simulators are the engineering accuracy reference, but aren't built for GPU-parallel fleets,
+								RL training loops, or photoreal sensor simulation. Hand-building each GPU machine model took weeks to months and didn't scale across product families.
+								I architected and led an agentic workflow that turns machine CAD and validated engineering data (or public specs when no reference model exists)
+								into simulation-ready Newton / Isaac Sim models in hours — with every model validated against the engineering reference.
+							</p>
+						</div>
+					</div>
+
+					<div class="pf__stats">
+						<div class="pf__stat"><strong>1–4 hrs</strong><span>per sim-ready machine (down from weeks–months)</span></div>
+						<div class="pf__stat"><strong>23 machines</strong><span>across trucks, loaders, compactors &amp; excavators</span></div>
+						<div class="pf__stat"><strong>100+</strong><span>reusable, unit-tested GPU components (Warp)</span></div>
+						<div class="pf__stat"><strong>100+ / GPU</strong><span>machines faster than real time (~1.8–2.5× frame cost)</span></div>
+					</div>
+
+					<div class="pf__stages" aria-label="Six pipeline stages">
+						<span class="pf__stages-label">6-stage gated pipeline</span>
+						<span class="pf__stage">1. Collect inputs</span><span class="pf__arrow">→</span>
+						<span class="pf__stage">2. Extract specs</span><span class="pf__arrow">→</span>
+						<span class="pf__stage">3. Prepare &amp; bind CAD</span><span class="pf__arrow">→</span>
+						<span class="pf__stage">4. Build physics</span><span class="pf__arrow">→</span>
+						<span class="pf__stage">5. Attach controls</span><span class="pf__arrow">→</span>
+						<span class="pf__stage">6. Validate &amp; deliver</span>
+					</div>
+
+					<div class="pf__grid">
+						<div class="pf__box">
+							<h4><i class="fas fa-robot"></i> Multi-agent orchestration &amp; two routes</h4>
+							<p>
+								Specialist AI agents (data analyst, CAD binder, physics author, logic author, evaluator, and spec-scavenger) coordinated by an orchestrator
+								drive deterministic, pytest-checked Python tools with SHA-256 input locks and human sign-off at every gate.
+								Supports both direct extraction from validated engineering models and a spec-driven route from public specs + CAD when no reference model exists.
+							</p>
+						</div>
+						<div class="pf__box">
+							<h4><i class="fas fa-cubes"></i> Reusable GPU component library</h4>
+							<p>
+								Built a shared, unit-tested GPU library in Python/Warp covering engines, torque converters, transmissions, steering, brakes, tires,
+								hydraulics, and signal blocks. New machines are assembled purely from YAML configuration with zero custom physics code per machine,
+								so every new machine strengthens the library for the next.
+							</p>
+						</div>
+						<div class="pf__box">
+							<h4><i class="fas fa-microchip"></i> Closed-loop controls &amp; autonomy</h4>
+							<p>
+								Runs real production controller DLLs in-process at their native 10 ms tick with an isolated instance per machine across parallel fleets
+								(bit-identical to single-machine runs), or compiles control logic to GPU kernels when no DLL is available.
+								Accepts operator inputs, scripted test events, RL policies, or an autonomy stack over ROS.
+							</p>
+						</div>
+					</div>
+
+					<div class="project__foot">
+						<ul class="chips chips--sm">
+							<li>NVIDIA Newton</li><li>Isaac Sim</li><li>Warp (GPU)</li><li>MuJoCo</li><li>USD</li><li>YAML</li><li>Python</li><li>pytest</li><li>Controller DLLs</li><li>ROS</li><li>AI agents</li>
+						</ul>
+					</div>
+				</article>
+
 				<article class="project reveal" data-cat="autonomy">
 					<button class="project__media" data-video="eCgasHrPLh4" aria-label="Play Path Planning video"><img loading="lazy" src="https://img.youtube.com/vi/eCgasHrPLh4/hqdefault.jpg" alt="Path planning demo" /><span class="play"><i class="fas fa-play"></i></span></button>
 					<div class="project__body">
@@ -457,7 +524,7 @@
 		<div class="container contact__inner reveal">
 			<p class="section__kicker">06 · Contact</p>
 			<h2 class="contact__title">Let's build the next generation of <span class="gradient-text">autonomous machines.</span></h2>
-			<p>Open to conversations about Physical AI, simulation, robotics and autonomy.</p>
+			<p>Open to conversations about Physical AI, simulation, robotics and autonomy.<br />My resume is available on request; send me a message on LinkedIn.</p>
 			<div class="hero__cta">
 				<a href="https://www.linkedin.com/in/amithachari29/" class="btn btn--primary" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> Connect on LinkedIn</a>
 				<a href="https://github.com/amithachari" class="btn btn--ghost" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
